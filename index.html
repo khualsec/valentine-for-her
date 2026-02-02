@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Dancing+Script:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+
+    <title>Will You Be My Valentine?</title>
+  </head>
+
+  <body>
+    <!-- Ask her out -->
+    <section class="screen screen-question" id="screenQuestion">
+      <div class="card">
+        <h1 class="title">Chau, will you be my Valentine?</h1>
+
+        <div class="gif_container">
+          <img
+            src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW5lenZyZHI5OXM2eW95b3pmMG40cWVrMDhtNjVuM3A4dGNxa2g2dSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/VM1fcpu2bKs1e2Kdbj/giphy.gif"
+            alt="Cute GIF"
+          />
+        </div>
+
+        <div class="buttons" id="buttonArea">
+          <button class="btn yes-button" id="yesBtn" type="button">Yes</button>
+          <button class="btn no-button" id="noBtn" type="button">No</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOADER -->
+    <section class="screen screen-loader" id="screenLoader" aria-hidden="true">
+      <div class="cssload-main">
+        <div class="cssload-heart">
+          <span class="cssload-heartL"></span>
+          <span class="cssload-heartR"></span>
+          <span class="cssload-square"></span>
+        </div>
+        <div class="cssload-shadow"></div>
+      </div>
+    </section>
+
+    <!-- Love Letter -->
+    <section class="screen screen-result" id="screenResult" aria-hidden="true">
+      <div class="card result-card">
+        <h1 class="title">YAY YOU SAID YESSS!! 💘</h1>
+
+        <video
+          class="gif-result"
+          id="resultVideo"
+          src="hug gif.mp4"
+          autoplay
+          loop
+          playsinline
+          muted
+        ></video>
+
+        <h2 class="subtitle">Open your love letter</h2>
+
+        <div class="envlope-wrapper">
+          <div
+            id="envelope"
+            class="close"
+            role="button"
+            tabindex="0"
+            aria-label="Envelope"
+          >
+            <div class="front flap"></div>
+            <div class="front pocket"></div>
+
+            <div class="letter">
+              <div class="words line1">To: Chau</div>
+              <div class="words line2">Dear Chau,</div>
+              <div class="words line3">You make my world brighter.</div>
+              <div class="words line4">Happy Valentine&apos;s Day.</div>
+            </div>
+
+            <div class="hearts">
+              <div class="heart a1"></div>
+              <div class="heart a2"></div>
+              <div class="heart a3"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reset">
+          <button id="openBtn" type="button">Open</button>
+          <button id="closeBtn" type="button">Close</button>
+        </div>
+
+        <button class="btn again-button" id="againBtn" type="button">
+          Play again 💚
+        </button>
+      </div>
+    </section>
+    <footer class="site-footer">
+      Made for Chau — Khual
+    </footer>
+  </body>
+</html>
